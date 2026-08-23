@@ -7,8 +7,6 @@
 
 ---
 
-[![spyder github activity graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shadowYEM&theme=radical&hide_border=true)](https://github.com/shadowYEM)
-
 
 ### 📊 Some Fun Stats:
 | ![image](https://github-readme-stats.vercel.app/api?username=shadowYEM&&show_icons=true&title_color=ffff88ff&icon_color=bb2acf&text_color=daf7dc&bg_color=151515) | ![My Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=spyder15&theme=midnight-purple) | 
@@ -34,11 +32,6 @@ ___
 
 ___  
 
-### 🤝 Connect with me:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/shadowYEM)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shadowYEM)
 
 
 
